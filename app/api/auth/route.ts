@@ -1,5 +1,7 @@
 import { NextResponse } from 'next/server';
 
+export const runtime = 'edge';
+
 // Hard-coded admin password (server-side only, never sent to client)
 const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || 'ttdemo_admin_2024';
 
