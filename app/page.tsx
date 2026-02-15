@@ -186,7 +186,7 @@ export default function DashboardPage() {
               {/* Download Card */}
               <div className="group relative w-full md:w-auto">
                 <div className="absolute -inset-0.5 bg-gradient-to-r from-indigo-500 to-purple-600 rounded-2xl opacity-50 blur group-hover:opacity-75 transition duration-1000 group-hover:duration-200"></div>
-                <a href="https://github.com/MonsterFlick/tt-app-mobile/releases/download/tt/ttdemo.apk" target="_blank" rel="noopener noreferrer" className="relative flex items-center justify-center gap-3 w-full md:w-72 h-full bg-slate-950 rounded-xl px-8 py-5 border border-white/10 hover:bg-slate-900 transition-colors">
+                <a href="https://drive.google.com/file/d/1vgMj9FPm7sdbSUDGz-_yzTHkjCCyJMpv/view?usp=sharing" target="_blank" rel="noopener noreferrer" className="relative flex items-center justify-center gap-3 w-full md:w-72 h-full bg-slate-950 rounded-xl px-8 py-5 border border-white/10 hover:bg-slate-900 transition-colors">
                   <svg className="w-6 h-6 text-indigo-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
                   </svg>
